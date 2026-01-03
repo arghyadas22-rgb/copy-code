@@ -1,0 +1,38 @@
+.honda-car{
+    margin: 50px;
+    margin-left: 830px;
+    border: 100px solid ;
+    border-top: red solid;
+    border-bottom: green solid;
+    border-right: yellow solid;
+    border-left: blue solid;
+    box-shadow: 10px 10px 10px 10px gray;
+    border-radius: 15px 15px 15px 15px;
+    /* justify-content: center;
+    align-items: center; */
+    display: flex;
+    text-align: center;
+    padding: 30px;
+    width: 160px;
+   
+   
+}
+h1{
+    text-align: center;
+}
+.dip2{
+    font-family: 'Courier New', Courier, monospace;
+    color: aliceblue;
+    margin: 80px;
+    margin-left: 850px;
+    text-align: center;
+    border: 5px solid;
+    border-top: red solid;
+    border-bottom: green solid;
+    border-right: yellow solid;
+    border-left: blue solid;
+    box-shadow: 10px 10px 10px 10px gray;
+    border-radius: 15px 15px 15px 15px;
+    padding: 10px;
+    width: 200px;
+}
